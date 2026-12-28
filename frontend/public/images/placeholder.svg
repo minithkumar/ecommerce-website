@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f3f1ec" />
+  <rect x="210" y="210" width="180" height="140" rx="8" fill="none" stroke="#9e998f" stroke-width="4" />
+  <circle cx="262" cy="256" r="14" fill="none" stroke="#9e998f" stroke-width="4" />
+  <polyline points="222,334 272,286 314,324 344,296 378,334" fill="none" stroke="#9e998f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="300" y="392" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#6f6a61" letter-spacing="1.2">IMAGE UNAVAILABLE</text>
+</svg>
